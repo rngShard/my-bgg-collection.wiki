@@ -1,0 +1,34 @@
+## Using Screen
+
+Easy way of deploying this app is using _screen_ on Linux (e.g. Raspberry Pi).
+
+- listing open screen-sessions
+```bash
+$ screen -ls
+```
+- connecting to open screen-session
+```bash
+$ screen -r [pid]    # supports tab-completion on pid
+```
+- killing screen-session:
+  - inside session, do ctrl+a,k,(y)
+
+
+## Building app
+
+- Within screen-session, retrieve latest version from git
+```bash
+$ git pull
+```
+- Build app
+```bash
+$ ng build --prod    # this may take a while
+```
+
+## Deploying with Python
+
+- Start python webserver in dist-directory
+```bash
+$ cd dist
+$ python3 -m http.server
+```
