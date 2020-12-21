@@ -18,10 +18,12 @@ $ screen -r [pid]    # supports tab-completion on pid
 
 - Within screen-session, retrieve latest version from git
 ```bash
+$ git checkout master
 $ git pull
 ```
 - Build app
 ```bash
+$ cd ..    # root of project
 $ ng build --prod    # this may take a while
 ```
 
