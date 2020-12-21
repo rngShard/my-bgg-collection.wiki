@@ -10,8 +10,10 @@ $ screen -ls
 ```bash
 $ screen -r [pid]    # supports tab-completion on pid
 ```
+- detaching screen-session
+  - inside session, do: Ctrl + a, d
 - killing screen-session:
-  - inside session, do ctrl+a,k,(y)
+  - inside session, do: Ctrl + a, k (y)
 
 
 ## Building app
